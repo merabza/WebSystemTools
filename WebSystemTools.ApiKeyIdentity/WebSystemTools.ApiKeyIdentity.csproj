@@ -2,11 +2,8 @@
 
     <ItemGroup>
         <PackageReference Include="Serilog" />
-    </ItemGroup>
-
-    <ItemGroup>
-      <ProjectReference Include="..\..\SystemTools\SystemTools.ApiContracts\SystemTools.ApiContracts.csproj" />
-      <ProjectReference Include="..\..\SystemTools\SystemTools.ApiKeysManagement\SystemTools.ApiKeysManagement.csproj" />
+        <PackageReference Include="SystemTools.ApiContracts" />
+        <PackageReference Include="SystemTools.ApiKeysManagement" />
     </ItemGroup>
 
 </Project>
