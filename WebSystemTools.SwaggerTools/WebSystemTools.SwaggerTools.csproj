@@ -5,11 +5,8 @@
         <!-- JwtBearer-ის ტრანზიტული Microsoft.Bcl.Cryptography 10.0.2 ცნობილ სისუსტეს შეიცავს (GHSA-jhxf-6qff-p2jg), ამიტომ პირდაპირ უფრო ახალი ვერსია; წაიშალოს, როცა JwtBearer-ი თავად მოიტანს 10.0.16-ს / 11.0.1-ს ან უფრო ახალს -->
         <PackageReference Include="Microsoft.Bcl.Cryptography" />
         <PackageReference Include="Swashbuckle.AspNetCore" />
-    </ItemGroup>
-
-    <ItemGroup>
-      <ProjectReference Include="..\..\SystemTools\SystemTools.ApiContracts\SystemTools.ApiContracts.csproj" />
-      <ProjectReference Include="..\..\SystemTools\SystemTools.SystemToolsShared\SystemTools.SystemToolsShared.csproj" />
+        <PackageReference Include="SystemTools.ApiContracts" />
+        <PackageReference Include="SystemTools.SystemToolsShared" />
     </ItemGroup>
 
 </Project>
